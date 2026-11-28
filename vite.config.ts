@@ -4,7 +4,6 @@ import react from '@vitejs/plugin-react';
 import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
-  base: '/craft-anything-download/',
   plugins: [react()],
   resolve: {
     alias: {
